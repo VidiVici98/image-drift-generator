@@ -10,4 +10,4 @@ pytest-cov>=4.0
 flake8>=7.3.0
 pre-commit>=3.0
 black>=25.11.0
-isort>=5.0
+isort>=9.0.2
