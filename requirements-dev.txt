@@ -2,7 +2,7 @@
 Pillow>=9.0.0
 numpy>=1.21.0
 OpenSimplex==0.4.5.1
-tqdm>=4.67.3
+tqdm>=4.70.2
 
 # Development and testing dependencies
 pytest>=8.4.2
